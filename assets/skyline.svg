@@ -562,11 +562,11 @@
 <ellipse cx="0" cy="3" rx="3.4" ry="5" fill="#ff3b3f"/><circle cx="0" cy="-3.5" r="2.4" fill="#ff3b3f"/>
 <circle cx="-.9" cy="-4" r=".7" fill="#fff"/><circle cx=".9" cy="-4" r=".7" fill="#fff"/></g></g>
 <g><circle r="13" fill="url(#orb)"/><circle r="2.4" fill="#fff"/><animateMotion dur="15s" begin="1s" repeatCount="indefinite" path="M31,3 H1069 A28,28 0 0 1 1097,31 V499 A28,28 0 0 1 1069,527 H31 A28,28 0 0 1 3,499 V31 A28,28 0 0 1 31,3 Z"/></g>
-<rect x="57.0" y="462" width="384.1" height="4" fill="#4d9fff"/>
-<rect x="441.1" y="462" width="246.2" height="4" fill="#e62429"/>
-<rect x="687.4" y="462" width="147.8" height="4" fill="#8e6bbf"/>
-<rect x="835.1" y="462" width="206.8" height="4" fill="#2a3349"/>
-<text x="57" y="488" font-size="20" letter-spacing="1.5" fill="#aab6d0">HTML 39  /  PYTHON 25  /  JAVASCRIPT 15</text>
+<rect x="57.0" y="462" width="275.8" height="4" fill="#4d9fff"/>
+<rect x="332.8" y="462" width="256.1" height="4" fill="#e62429"/>
+<rect x="588.9" y="462" width="236.4" height="4" fill="#8e6bbf"/>
+<rect x="825.3" y="462" width="216.7" height="4" fill="#2a3349"/>
+<text x="57" y="488" font-size="20" letter-spacing="1.5" fill="#aab6d0">HTML 28  /  TYPESCRIPT 26  /  PYTHON 24</text>
 <text x="892" y="488" text-anchor="end" font-size="19" letter-spacing="1.5" fill="#aab6d0">LESS</text>
 <rect x="900" y="477" width="12" height="12" rx="3" fill="#111827"/>
 <rect x="917" y="477" width="12" height="12" rx="3" fill="#2f609a"/>
