@@ -93,7 +93,7 @@
 <g clip-path="url(#pane)"><rect x="24" y="72" width="0" height="2.5" fill="url(#g2)"><animate attributeName="width" values="0;0;1052;1052;0" keyTimes="0.0000;0.0761;0.5717;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></rect></g>
 <text x="44" y="96" font-size="24" letter-spacing="6" fill="#ffffff" font-weight="700">ACTIVITY SKYLINE</text>
 <text x="1056" y="96" text-anchor="end" font-size="20" letter-spacing="2.5" fill="#ff5a5f">SPIDER-SENSE: SCANNING</text>
-<text x="44" y="148" font-size="32" font-weight="700" letter-spacing="1" fill="url(#gn)">223</text>
+<text x="44" y="148" font-size="32" font-weight="700" letter-spacing="1" fill="url(#gn)">228</text>
 <text x="44" y="176" font-size="19" letter-spacing="2" fill="#aab6d0">CONTRIBUTIONS / 12 MO</text>
 <text x="330" y="148" font-size="32" font-weight="700" letter-spacing="1" fill="url(#gn)">3</text>
 <text x="330" y="176" font-size="19" letter-spacing="2" fill="#aab6d0">CURRENT STREAK</text>
@@ -515,9 +515,9 @@
 </g></g>
 <g transform="translate(932 410)"><g transform="scale(1 0)">
 <animateTransform attributeName="transform" type="scale" values="1 0;1 0;1 1.2;1 1;1 1;1 0" keyTimes="0.0000;0.5375;0.5527;0.5660;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/>
-<polygon points="0,0 16,0 16,-68 0,-68" fill="#d9283a"/>
-<polygon points="16,0 26,-9 26,-77 16,-68" fill="#85121f"/>
-<polygon points="0,-68 16,-68 26,-77 10,-77" fill="#ff8a8d" stroke="#ffffff" stroke-opacity=".28" stroke-width=".6"><animate attributeName="fill" values="#ff8a8d;#ff8a8d;#ffffff;#ff8a8d;#ff8a8d" keyTimes="0.0000;0.5375;0.5413;0.5803;1.0000" dur="10.51s" repeatCount="indefinite"/></polygon>
+<polygon points="0,0 16,0 16,-92 0,-92" fill="#ff3b44"/>
+<polygon points="16,0 26,-9 26,-101 16,-92" fill="#a8161f"/>
+<polygon points="0,-92 16,-92 26,-101 10,-101" fill="#ffb3b5" stroke="#ffffff" stroke-opacity=".28" stroke-width=".6"><animate attributeName="fill" values="#ffb3b5;#ffb3b5;#ffffff;#ffb3b5;#ffb3b5" keyTimes="0.0000;0.5375;0.5413;0.5803;1.0000" dur="10.51s" repeatCount="indefinite"/></polygon>
 </g></g>
 <line x1="490.0" y1="293.5" x2="476.0" y2="311.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.1094;0.1332;0.2237;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
 <line x1="476.0" y1="311.5" x2="604.0" y2="229.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.1397;0.1635;0.2539;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
@@ -537,8 +537,8 @@
 <line x1="820.0" y1="313.5" x2="929.0" y2="205.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.4774;0.5012;0.5916;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
 <line x1="929.0" y1="205.5" x2="937.0" y2="329.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.4972;0.5210;0.6114;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
 <line x1="937.0" y1="329.5" x2="990.0" y2="293.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.5202;0.5440;0.6344;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
-<line x1="990.0" y1="293.5" x2="945.0" y2="337.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.5470;0.5708;0.6612;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
-<line x1="945.0" y1="337.5" x2="959.0" y2="341.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.5641;0.5879;0.6783;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
+<line x1="990.0" y1="293.5" x2="945.0" y2="313.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.5470;0.5708;0.6612;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
+<line x1="945.0" y1="313.5" x2="959.0" y2="341.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.5641;0.5879;0.6783;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
 <line x1="959.0" y1="341.5" x2="973.0" y2="347.5" stroke="#cfe0ff" stroke-width=".8" opacity="0"><animate attributeName="opacity" values="0;0;.55;.32;.32;0" keyTimes="0.0000;0.5812;0.6050;0.6955;0.9143;1.0000" dur="10.51s" repeatCount="indefinite"/></line>
 <ellipse cx="490.0" cy="315.5" rx="4" ry="1.7" fill="none" stroke="#8cc8ff" stroke-width="1.6" opacity="0"><animate attributeName="rx" values="4;4;38;38" keyTimes="0.0000;0.0761;0.1285;1.0000" dur="10.51s" repeatCount="indefinite"/><animate attributeName="ry" values="1.7;1.7;15;15" keyTimes="0.0000;0.0761;0.1285;1.0000" dur="10.51s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0.0000;0.0761;0.0771;0.1285;1.0000" dur="10.51s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="476.0" cy="333.5" rx="4" ry="1.7" fill="none" stroke="#8cc8ff" stroke-width="1.6" opacity="0"><animate attributeName="rx" values="4;4;38;38" keyTimes="0.0000;0.0933;0.1456;1.0000" dur="10.51s" repeatCount="indefinite"/><animate attributeName="ry" values="1.7;1.7;15;15" keyTimes="0.0000;0.0933;0.1456;1.0000" dur="10.51s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0.0000;0.0933;0.0942;0.1456;1.0000" dur="10.51s" repeatCount="indefinite"/></ellipse>
